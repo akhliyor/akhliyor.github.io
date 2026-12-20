@@ -1,6 +1,6 @@
-# abdulhamidovahliyor0222-svg.github.io
+# akhliyor.github.io
 
-Source of my personal portfolio site — **https://abdulhamidovahliyor0222-svg.github.io/** — served by GitHub Pages straight from this branch.
+Source of my personal portfolio site — **https://akhliyor.github.io/** — served by GitHub Pages straight from this branch.
 
 ## What's here
 
